@@ -1,0 +1,7 @@
+D:\Demo Micro Project\Demo1\CorporateAssetRequestSystem.Test\bin\Debug\net9.0\.msCoverageSourceRootsMapping_CorporateAssetRequestSystem.Test
+D:\Demo Micro Project\Demo1\CorporateAssetRequestSystem.Test\obj\Debug\net9.0\CorporateAssetRequestSystem.Test.csproj.AssemblyReference.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestSystem.Test\obj\Debug\net9.0\MvcTestingAppManifest.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestSystem.Test\obj\Debug\net9.0\CorporateAssetRequestSystem.Test.GeneratedMSBuildEditorConfig.editorconfig
+D:\Demo Micro Project\Demo1\CorporateAssetRequestSystem.Test\obj\Debug\net9.0\CorporateAssetRequestSystem.Test.AssemblyInfoInputs.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestSystem.Test\obj\Debug\net9.0\CorporateAssetRequestSystem.Test.AssemblyInfo.cs
+D:\Demo Micro Project\Demo1\CorporateAssetRequestSystem.Test\obj\Debug\net9.0\CorporateAssetRequestSystem.Test.csproj.CoreCompileInputs.cache

@@ -1,0 +1,278 @@
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\appsettings.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.staticwebassets.endpoints.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.exe
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.deps.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.runtimeconfig.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.pdb
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Humanizer.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\MySqlConnector.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.CodeDom.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.csproj.AssemblyReference.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.AssemblyInfoInputs.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.AssemblyInfo.cs
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.csproj.CoreCompileInputs.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\scopedcss\bundle\CorporateAssetRequestAPI.styles.css
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\Corporat.3FA46CE5.Up2Date
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\refint\CorporateAssetRequestAPI.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.pdb
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.genruntimeconfig.cache
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\ref\CorporateAssetRequestAPI.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ClosedXML.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Irony.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.barcodes.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.forms.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.io.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.kernel.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.layout.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.pdfa.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.sign.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.svg.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.commons.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.html2pdf.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\XLParser.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.bouncy-castle-adapter.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+D:\Demo Micro Project\Demo1\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.sourcelink.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\appsettings.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.staticwebassets.endpoints.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.exe
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.deps.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.runtimeconfig.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\CorporateAssetRequestAPI.pdb
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\BouncyCastle.Cryptography.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ClosedXML.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Humanizer.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Irony.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.barcodes.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.bouncy-castle-connector.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.forms.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.io.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.kernel.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.layout.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.pdfa.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.sign.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.styledxmlparser.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.svg.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.bouncy-castle-adapter.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.commons.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\itext.html2pdf.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.Bcl.TimeProvider.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\MySqlConnector.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Pomelo.EntityFrameworkCore.MySql.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.CodeDom.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\XLParser.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.csproj.AssemblyReference.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.AssemblyInfoInputs.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.AssemblyInfo.cs
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.csproj.CoreCompileInputs.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.MvcApplicationPartsAssemblyInfo.cs
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.MvcApplicationPartsAssemblyInfo.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.sourcelink.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\scopedcss\bundle\CorporateAssetRequestAPI.styles.css
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.build.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.development.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\Corporat.3FA46CE5.Up2Date
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\refint\CorporateAssetRequestAPI.dll
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.pdb
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\CorporateAssetRequestAPI.genruntimeconfig.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\obj\Debug\net8.0\ref\CorporateAssetRequestAPI.dll

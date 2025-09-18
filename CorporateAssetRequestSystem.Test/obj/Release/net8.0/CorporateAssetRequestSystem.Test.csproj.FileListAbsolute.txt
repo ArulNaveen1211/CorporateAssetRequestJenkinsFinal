@@ -1,0 +1,7 @@
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\CorporateAssetRequestSystem.Test\obj\Release\net8.0\CorporateAssetRequestSystem.Test.csproj.AssemblyReference.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\CorporateAssetRequestSystem.Test\obj\Release\net8.0\MvcTestingAppManifest.json
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\CorporateAssetRequestSystem.Test\obj\Release\net8.0\CorporateAssetRequestSystem.Test.GeneratedMSBuildEditorConfig.editorconfig
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\CorporateAssetRequestSystem.Test\obj\Release\net8.0\CorporateAssetRequestSystem.Test.AssemblyInfoInputs.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\CorporateAssetRequestSystem.Test\obj\Release\net8.0\CorporateAssetRequestSystem.Test.AssemblyInfo.cs
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\CorporateAssetRequestSystem.Test\obj\Release\net8.0\CorporateAssetRequestSystem.Test.csproj.CoreCompileInputs.cache
+D:\Micro Project\Micro Project CARS\CorporateAssetRequestAPI\CorporateAssetRequestSystem.Test\obj\Release\net8.0\CorporateAssetRequestSystem.Test.sourcelink.json
